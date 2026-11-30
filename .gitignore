@@ -5,6 +5,7 @@
 /benchmarks/tasks/BENCH-EMBEDDINGS-001/tmp/
 /benchmarks/tasks/BENCH-EMBEDDINGS-001/**/*.safetensors
 /benchmarks/tasks/BENCH-EMBEDDINGS-001/**/pytorch_model*.bin
+/benchmarks/tasks/BENCH-EMBEDDINGS-001/**/*.npy
 /scripts/embeddings/tmp/
 __pycache__/
 *.py[cod]
