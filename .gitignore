@@ -1,4 +1,11 @@
 .venv/
+.venv-embeddings/
+.ipynb_checkpoints/
+/benchmarks/tasks/BENCH-EMBEDDINGS-001/.cache/
+/benchmarks/tasks/BENCH-EMBEDDINGS-001/tmp/
+/benchmarks/tasks/BENCH-EMBEDDINGS-001/**/*.safetensors
+/benchmarks/tasks/BENCH-EMBEDDINGS-001/**/pytorch_model*.bin
+/scripts/embeddings/tmp/
 __pycache__/
 *.py[cod]
 .pytest_cache/
