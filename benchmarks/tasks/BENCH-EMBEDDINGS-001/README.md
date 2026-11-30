@@ -27,3 +27,20 @@ HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 "$python" scripts/embeddings/prepare_emb
 ```
 
 El directorio de datos contiene el manifiesto, el informe de validación, el vocabulario con los motivos de exclusión, la auditoría de palabras y ambas matrices de candidatas. Consulta [el protocolo](protocol.md) para interpretar las filas y reproducir el filtro.
+
+## Ejecución del notebook
+
+El [notebook autocontenido](notebooks/exploracion_embeddings.ipynb) contiene los cuatro diseños congelados en `7027ab5` y comprueba sus hashes y el universo de candidatas. Para reproducirlo en ia-server y conservar una copia ejecutada en el directorio de resultados:
+
+```bash
+task=benchmarks/tasks/BENCH-EMBEDDINGS-001
+export EMBEDDINGS_RESULTS_DIR=/srv/data/embeddings/BENCH-EMBEDDINGS-001
+(cd "$task/datasets" && sha256sum -c SHA256SUMS.txt)
+HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 OPENBLAS_NUM_THREADS=1 \
+  .venv-embeddings/bin/jupyter nbconvert --to notebook --execute \
+  --ExecutePreprocessor.kernel_name=bench-embeddings-001 \
+  --ExecutePreprocessor.timeout=300 --output-dir="$EMBEDDINGS_RESULTS_DIR" \
+  "$task/notebooks/exploracion_embeddings.ipynb"
+```
+
+Todos los CSV, las figuras PNG y `experiment_metrics.json` se exportan al directorio configurado.

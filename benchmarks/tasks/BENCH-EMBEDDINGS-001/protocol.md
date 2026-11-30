@@ -23,4 +23,8 @@ Estas reglas determinan la elegibilidad técnica. El universo puede contener nom
 
 Auditar las 30 formas inglesas de la lista original en el orden recibido, sin añadir tokens especiales. Registrar palabra, tokens, identificadores, cantidad, validez y motivo de exclusión en `tokenization_audit.csv`. Si una palabra se divide en varios tokens, conservar la segmentación completa como evidencia. La admisión depende únicamente de la tokenización y del filtro del vocabulario.
 
-La etapa 3 termina con las matrices y la auditoría. Los vecinos, las analogías y la evaluación de pluralización se ejecutarán en la etapa experimental.
+## Diseño experimental congelado
+
+El commit `7027ab5` fijó los cuatro conjuntos de `datasets/` y sus SHA-256 antes de calcular similitudes. La auditoría vuelve a verificar todas las formas y conserva los descartes por caso. El notebook comprueba además el hash de los 21.745 identificadores, serializados como enteros de 32 bits en orden ascendente con el byte menos significativo primero.
+
+En los tres tests se calcula la aritmética en los vectores originales y se normaliza la consulta antes de puntuar. El ranking ordena por coseno descendente e ID de token ascendente. En vecinos se excluye la consulta. En analogías se excluyen las tres entradas tanto para la consulta transformada como para la referencia. En pluralización se excluye solo el singular. Las direcciones promedio de Leave-One-Out excluyen el par evaluado, y la comparación directa usa los casos evaluables por los tres métodos. Para la consistencia de direcciones se considera cada pareja no ordenada de diferencias una sola vez.
