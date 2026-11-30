@@ -1,0 +1,22 @@
+{
+  "Animals": [
+    "cat",
+    "dog",
+    "horse"
+  ],
+  "Food": [
+    "bread",
+    "apple",
+    "cheese"
+  ],
+  "Emotions": [
+    "happy",
+    "sad",
+    "angry"
+  ],
+  "Technology": [
+    "computer",
+    "keyboard",
+    "software"
+  ]
+}

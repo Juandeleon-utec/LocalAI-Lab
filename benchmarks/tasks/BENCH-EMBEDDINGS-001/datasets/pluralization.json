@@ -1,0 +1,162 @@
+[
+  {
+    "singular": "cat",
+    "plural": "cats",
+    "pattern": "-s"
+  },
+  {
+    "singular": "dog",
+    "plural": "dogs",
+    "pattern": "-s"
+  },
+  {
+    "singular": "book",
+    "plural": "books",
+    "pattern": "-s"
+  },
+  {
+    "singular": "car",
+    "plural": "cars",
+    "pattern": "-s"
+  },
+  {
+    "singular": "house",
+    "plural": "houses",
+    "pattern": "-s"
+  },
+  {
+    "singular": "tree",
+    "plural": "trees",
+    "pattern": "-s"
+  },
+  {
+    "singular": "bird",
+    "plural": "birds",
+    "pattern": "-s"
+  },
+  {
+    "singular": "table",
+    "plural": "tables",
+    "pattern": "-s"
+  },
+  {
+    "singular": "box",
+    "plural": "boxes",
+    "pattern": "-es"
+  },
+  {
+    "singular": "bus",
+    "plural": "buses",
+    "pattern": "-es"
+  },
+  {
+    "singular": "church",
+    "plural": "churches",
+    "pattern": "-es"
+  },
+  {
+    "singular": "class",
+    "plural": "classes",
+    "pattern": "-es"
+  },
+  {
+    "singular": "match",
+    "plural": "matches",
+    "pattern": "-es"
+  },
+  {
+    "singular": "watch",
+    "plural": "watches",
+    "pattern": "-es"
+  },
+  {
+    "singular": "glass",
+    "plural": "glasses",
+    "pattern": "-es"
+  },
+  {
+    "singular": "dish",
+    "plural": "dishes",
+    "pattern": "-es"
+  },
+  {
+    "singular": "city",
+    "plural": "cities",
+    "pattern": "-ies"
+  },
+  {
+    "singular": "baby",
+    "plural": "babies",
+    "pattern": "-ies"
+  },
+  {
+    "singular": "country",
+    "plural": "countries",
+    "pattern": "-ies"
+  },
+  {
+    "singular": "party",
+    "plural": "parties",
+    "pattern": "-ies"
+  },
+  {
+    "singular": "story",
+    "plural": "stories",
+    "pattern": "-ies"
+  },
+  {
+    "singular": "family",
+    "plural": "families",
+    "pattern": "-ies"
+  },
+  {
+    "singular": "company",
+    "plural": "companies",
+    "pattern": "-ies"
+  },
+  {
+    "singular": "lady",
+    "plural": "ladies",
+    "pattern": "-ies"
+  },
+  {
+    "singular": "child",
+    "plural": "children",
+    "pattern": "Irregular"
+  },
+  {
+    "singular": "mouse",
+    "plural": "mice",
+    "pattern": "Irregular"
+  },
+  {
+    "singular": "man",
+    "plural": "men",
+    "pattern": "Irregular"
+  },
+  {
+    "singular": "woman",
+    "plural": "women",
+    "pattern": "Irregular"
+  },
+  {
+    "singular": "foot",
+    "plural": "feet",
+    "pattern": "Irregular"
+  },
+  {
+    "singular": "tooth",
+    "plural": "teeth",
+    "pattern": "Irregular"
+  },
+  {
+    "singular": "goose",
+    "plural": "geese",
+    "pattern": "Irregular"
+  },
+  {
+    "singular": "person",
+    "plural": "people",
+    "pattern": "Irregular"
+  }
+]

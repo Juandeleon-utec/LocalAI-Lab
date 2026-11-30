@@ -1,0 +1,107 @@
+[
+  {
+    "a": "man",
+    "b": "king",
+    "c": "woman",
+    "expected": "queen",
+    "relation": "Gender and family"
+  },
+  {
+    "a": "man",
+    "b": "father",
+    "c": "woman",
+    "expected": "mother",
+    "relation": "Gender and family"
+  },
+  {
+    "a": "boy",
+    "b": "brother",
+    "c": "girl",
+    "expected": "sister",
+    "relation": "Gender and family"
+  },
+  {
+    "a": "france",
+    "b": "paris",
+    "c": "italy",
+    "expected": "rome",
+    "relation": "Country and capital"
+  },
+  {
+    "a": "germany",
+    "b": "berlin",
+    "c": "spain",
+    "expected": "madrid",
+    "relation": "Country and capital"
+  },
+  {
+    "a": "england",
+    "b": "london",
+    "c": "japan",
+    "expected": "tokyo",
+    "relation": "Country and capital"
+  },
+  {
+    "a": "cat",
+    "b": "cats",
+    "c": "dog",
+    "expected": "dogs",
+    "relation": "Singular and plural"
+  },
+  {
+    "a": "book",
+    "b": "books",
+    "c": "car",
+    "expected": "cars",
+    "relation": "Singular and plural"
+  },
+  {
+    "a": "child",
+    "b": "children",
+    "c": "man",
+    "expected": "men",
+    "relation": "Singular and plural"
+  },
+  {
+    "a": "walk",
+    "b": "walked",
+    "c": "jump",
+    "expected": "jumped",
+    "relation": "Base and past"
+  },
+  {
+    "a": "play",
+    "b": "played",
+    "c": "work",
+    "expected": "worked",
+    "relation": "Base and past"
+  },
+  {
+    "a": "go",
+    "b": "went",
+    "c": "eat",
+    "expected": "ate",
+    "relation": "Base and past"
+  },
+  {
+    "a": "big",
+    "b": "bigger",
+    "c": "small",
+    "expected": "smaller",
+    "relation": "Comparatives"
+  },
+  {
+    "a": "fast",
+    "b": "faster",
+    "c": "slow",
+    "expected": "slower",
+    "relation": "Comparatives"
+  },
+  {
+    "a": "high",
+    "b": "higher",
+    "c": "low",
+    "expected": "lower",
+    "relation": "Comparatives"
+  }
+]

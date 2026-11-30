@@ -1,0 +1,62 @@
+[
+  {
+    "a": "happy",
+    "b": "joyful",
+    "relation": "Synonyms"
+  },
+  {
+    "a": "happy",
+    "b": "glad",
+    "relation": "Synonyms"
+  },
+  {
+    "a": "big",
+    "b": "large",
+    "relation": "Synonyms"
+  },
+  {
+    "a": "fast",
+    "b": "quick",
+    "relation": "Synonyms"
+  },
+  {
+    "a": "happy",
+    "b": "sad",
+    "relation": "Antonyms"
+  },
+  {
+    "a": "hot",
+    "b": "cold",
+    "relation": "Antonyms"
+  },
+  {
+    "a": "big",
+    "b": "small",
+    "relation": "Antonyms"
+  },
+  {
+    "a": "easy",
+    "b": "difficult",
+    "relation": "Antonyms"
+  },
+  {
+    "a": "happy",
+    "b": "keyboard",
+    "relation": "Unrelated"
+  },
+  {
+    "a": "bread",
+    "b": "planet",
+    "relation": "Unrelated"
+  },
+  {
+    "a": "horse",
+    "b": "software",
+    "relation": "Unrelated"
+  },
+  {
+    "a": "cheese",
+    "b": "computer",
+    "relation": "Unrelated"
+  }
+]
