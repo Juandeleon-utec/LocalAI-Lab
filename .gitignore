@@ -5,3 +5,5 @@ __pycache__/
 *.gguf
 academic-screening-evidence-*.tar.gz
 academic-screening-evidence-*.tar.gz.sha256
+
+/.venv-llm-eval/
