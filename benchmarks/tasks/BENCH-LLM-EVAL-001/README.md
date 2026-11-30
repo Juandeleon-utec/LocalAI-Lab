@@ -34,4 +34,4 @@ El primer texto alcanzó 90 palabras. El cálculo fue correcto y redundante. La 
 El notebook publicado contiene las salidas, la evaluación por criterio y la comprobación de reproducibilidad. El directorio externo `/srv/data/llm-eval/BENCH-LLM-EVAL-001/` conserva el informe ejecutado, la evidencia de ambas inferencias, los datos de evaluación, la figura y los checksums. La instantánea de pesos permanece en `/srv/models/llm-eval/`.
 
 
-La réplica coincidió en todos los campos deterministas comparados. SHA-256 del notebook ejecutado: "75603de00d0eff687cd199c88577e287db0371523639d1f6859d74a4200fd45d".
+La réplica coincidió en todos los campos deterministas comparados. SHA-256 del notebook ejecutado: "c24d028d7b6ae6fde72ac3a3cabc33962d810d0080ef9e57cd9db0077bf14441".
